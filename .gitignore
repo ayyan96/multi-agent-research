@@ -1,0 +1,5 @@
+line 1:  .env
+line 2:  .venv/
+line 3:  __pycache__/
+line 4:  *.pyc
+line 5:  *.pyo
